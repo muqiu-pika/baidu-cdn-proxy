@@ -78,7 +78,7 @@ proxies:
       Proxy-Connection: "Keep-Alive"
       X-T5-Auth: "1951164069"
       User-Agent: "okhttp/3.11.0 SP-engine/2.71.0 Dalvik/2.1.0 (Linux; U; Android 9; HMA-AL00 Build/PQ3B.190801.002) baiduboxapp/13.33.0.11 (Baidu; P1 9)"
-  # 163.177.17.6  广东省广州市 联通
+  # 163.177.17.6  China · Guangdong Sheng · Guangzhou · China Unicom Guangdong IP network
   - name: "百度-中国广东广州-联通-2"
     type: http
     server: 163.177.17.6
@@ -88,7 +88,7 @@ proxies:
       Proxy-Connection: "Keep-Alive"
       X-T5-Auth: "1951164069"
       User-Agent: "okhttp/3.11.0 SP-engine/2.71.0 Dalvik/2.1.0 (Linux; U; Android 9; HMA-AL00 Build/PQ3B.190801.002) baiduboxapp/13.33.0.11 (Baidu; P1 9)"
-  # 180.101.50.208  江苏省南京市 电信
+  # 180.101.50.208  China · Jiangsu Sheng · Nanjing · China Telecom
   - name: "百度-中国江苏南京-电信"
     type: http
     server: 180.101.50.208
@@ -98,7 +98,7 @@ proxies:
       Proxy-Connection: "Keep-Alive"
       X-T5-Auth: "1951164069"
       User-Agent: "okhttp/3.11.0 SP-engine/2.71.0 Dalvik/2.1.0 (Linux; U; Android 9; HMA-AL00 Build/PQ3B.190801.002) baiduboxapp/13.33.0.11 (Baidu; P1 9)"
-  # 180.101.50.249  江苏省南京市 电信
+  # 180.101.50.249  China · Jiangsu Sheng · Nanjing · China Telecom
   - name: "百度-中国江苏南京-电信-2"
     type: http
     server: 180.101.50.249
